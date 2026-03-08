@@ -1,0 +1,30 @@
+# events.py
+# De 25 faste hendelsene for Praha Bingo
+
+EVENTS = [
+    "Fotobomb et annet lag på tur",
+    "Stående applaus når AC slår hel",
+    "Bestill mat/drikke på Tjekkisk ",
+    "Besøk Kafka Rotating Head",
+    "Ta en runde shots Becherovka",
+    "Selfie med statue på Charles brua",
+    "Lag 30 sek dokumentar om Praha",
+    "Chug en lokal øl på under 10 sek",
+    "Finn statuen Man Hanging Out ",
+    "Besøk Piss-skulpturen i byen",
+    "Finn en fungerende paternosterheis", 
+    "Kjøp stygge klær til hattepartner", 
+    "Kjøp en maskot for hele gjengen",
+    "Trikke ett stopp tilfeldig retning",
+    "Drikk på en bar under bakkenivå",
+    "Fullfør en øl før Charles-broa",
+    "Ta et bilde fra Powder Tower",
+    "High five 5 lokale mennesker",
+    "Finn den smaleste gaten i Praha", 
+    "Dans en dans ved Dancing House",
+    "Vink til turistbåt, få 5 vink tilbake", 
+    "Gruppebilde foran Wenceslas Square",
+    "Drikk øl på tre forskjellige barer",
+    "Be en bønn ved St. Nicholas",
+    "Kreativt bilde ved Petrin Tower",
+]
